@@ -1,3 +1,9 @@
+/*  1 Count each course’s prerequisites. This count is its indegree.
+    2 Put every course with indegree 0 into a queue. Those courses can be taken now.
+    3 Take a course from the queue and add it to the answer.
+    4 For each course that depends on it, reduce that course’s indegree by 1. If its indegree reaches 0, add it to the queue.
+    5 If the answer contains all numCourses courses, return it. If not, there’s a cycle, so no valid order exists.*/
+
 class Solution {
 public:
     vector<int> findOrder(int numCourses, vector<vector<int>>& prerequisites) {
